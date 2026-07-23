@@ -1,6 +1,7 @@
-langchain-google-genai
+streamlit
 langchain
 langchain-community
-langchain-text-splitters  
-dotenv 
+langchain-text-splitters
+langchain-google-genai
+python-dotenv
 pypdf
